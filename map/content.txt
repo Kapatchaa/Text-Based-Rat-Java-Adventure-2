@@ -1,0 +1,38 @@
+# Content for the rooms, items, npcs and machines in layout.txt
+# One entry per line, fields separated by ;
+#
+# ROOM;<room id>;<name>;<description>
+# ITEM;<item slot or room id>;<name>;<description>;<text shown when used>
+# NPC;<room id>;<name>;<dialogue>
+# MACHINE;<room id>;PRODUCER;<name>;<description>;<ON or OFF>;<resource made>;<amount>
+# MACHINE;<room id>;CONSUMER;<name>;<description>;<ON or OFF>;<resource used>;<amount>
+# MACHINE;<room id>;CONVERTER;<name>;<description>;<ON or OFF>;<resource used>;<amount>;<resource made>;<amount>
+# RESOURCE;<name>;<starting amount>
+
+ROOM;R0;Sewer Entrance;The Sewer Entrance is the main hotspot for all rats to meet up. Famously Pink Rat performed a fesitval here.
+ROOM;R1;Worship Grounds;What once used to be a Garbage Dump now provides cheese-sap for all rats to live with. A god in their eyes.
+ROOM;R2;Throne Room;The Throne Room is the largest room in the sewer dedicated to the Rat King who guards a suspicious metal door.
+ROOM;R3;Ceremoncy Plaza;The Ceremony Plaza is an meuseum dedicated to one item. The Fancy Cheese. It's loved and admired by every rat.
+ROOM;R4;Tech Tunnels;The Tech Tunnels are a selection of excibated paths created by human phone users.
+ROOM;R5;Vault;The Vault is used to store the Rat King's most valuable item which currently is your wife.
+
+ITEM;R3;Fancy Cheese;A piece of cheese displayed for it's amazing and perfect ratio of cheese to cheese.;The Cheese was so fancy that the rat king took it and ran. However, his power still looms...
+ITEM;R4;Techy Cheese;A piece of cheese left behind by a human phone user that intertwined with the cables in the tunnel.;Inserting the Techy Cheese into the Cheese Tree made it work at twice the speed. Wow inovation am I right?
+#maybe change this one to be more useful? like activate machine
+ITEM;R1;God Cheese;A piece of cheese worshipped by the rats for being grown by the Cheese Tree.;Your Rat Wife thanks you for saving the rat sewers from the Rat King and tells you to wait now.
+
+NPC;R2;Rat King;HAHA! I am the Rat King, I have taken your wife. I will never let her go. (well unless I have some fancy cheese)
+NPC;R5;Rat Wife;Thank you for saving me Rat Husband. We must take down the Rat King once and for all. Help me turn off his machine that provides him happiness.
+
+MACHINE;R1;PRODUCER;Cheese Tree;A mythical tree that producer Cheese-sap in its wood;OFF;cheese-sap;1
+MACHINE;R5;CONSUMER;Happiness for the Rat King;The Rat King's Happiness is decreasing as he waits for his Cheese;ON;happiness;1
+MACHINE;R2;CONVERTER;Gifts;A Gift of Cheese-Sap from you to the Rat King;OFF;cheese-sap;2;happiness;1
+
+RESOURCE;happiness;5
+RESOURCE;cheese-sap;3
+
+
+# RESOURCE;<name>;<starting amount>
+# producer happiness of rat king if too low endcondition lose
+# consumer cheese-sap // required for you to live because it comes from the great tree if too low, you die
+# converter cheese-sap to increase rat king happiness

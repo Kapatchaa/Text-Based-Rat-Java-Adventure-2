@@ -1,0 +1,6 @@
+ROOM;R0;hub;A central hub.
+ROOM;R1;lab;A small lab.
+ROOM;R2;vault;A locked vault.
+ITEM;KEY_SLOT;key;A small brass key.;The vault door clicks open.
+NPC;R1;guard;Halt!
+MACHINE;R0;PRODUCER;pump;A hand pump.;ON;water;2
